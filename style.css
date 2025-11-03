@@ -1,0 +1,217 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333;
+  background-color: var(--diego);
+}
+.ancho{
+    width: 1200px;
+    margin: auto;
+}
+.centrar{
+    text-align: center;
+}
+:root{
+    --rosa: #ff3281;
+    --carnita: #fff9f1;
+    --diego: #000;
+    --blanco: #fff;
+    --rosao: #ed015c;
+    --grisc: #bbb8b8;
+}
+.padre{
+    text-align: center;
+    background-color: white;
+}
+.logo{
+    display: inline-block;
+    text-align: left;
+    vertical-align: middle;
+    padding-right: 800px;
+}
+.redes{
+    display: inline-block;
+    text-align: right;
+}
+.redes img{
+    padding-right: 30px;
+}
+.redes img:last-child{
+    padding-right: 0px;
+}
+.top{
+    background-color: var(--rosao);
+    height: 10px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    border: 2px var(--diego) solid;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+nav a{
+    color: var(--diego);
+    text-decoration: none;
+}
+.promo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    height: 55vh;
+    background-image: url(imagenes/fondopiedras.jpg);
+}
+.promo_info{
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    padding: 0 20px;
+}
+.promo h2{
+    color: var(--blanco);
+    margin-bottom: 20px;
+    line-height: 1.3;
+    font-size: 3ch;
+}
+.promo p{
+    font-size: 15px;
+    margin-bottom: 40px;
+    color: var(--blanco);
+}
+.btn{
+    text-decoration: none;
+    font-size: 15px;
+    border: 2px var(--rosa) solid;
+    color: var(--blanco);
+    background-color: none;
+    padding: 10px 30px;
+}
+.rosa{
+    background-color: var(--rosa);
+}
+.rosat{
+    color: var(--rosa);
+    font-weight: bold;
+}
+.prod_info{
+    width: 550px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: justify;
+}
+.prod_info h3{
+    font-size: 15px;
+    text-align: left;
+}
+.prod_info p{
+    font-size: 10px;
+    line-height: 30px;
+    padding-right: 50px;
+    text-align: justify;
+}
+.img_prod{
+    width: 600px;
+    text-align: center;
+    display: inline-flex;
+    vertical-align: middle;
+    padding-left: 24px;
+}
+.talento{
+    background-color: var(--carnita);
+    padding-top: 30px;
+}
+.img_talento{
+    width: 600px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
+    padding-left: 80px;
+}
+.img_talento img{
+    border-radius: 20px;
+}
+.talento_info{
+    width: 550px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: justify;
+    padding-right: 30px;
+}
+.talento_info h4{
+    font-size: 15px;
+    line-height: 30px;
+}
+.talento_info p{
+    font-size: 10px;
+    color: var(--grisc);
+    line-height: 20px;
+}
+.not_info{
+    width: 550px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: justify;
+    padding-left: 80px;
+}
+.not_info h3{
+    font-size: 30px;
+}
+.img_not{
+    width: 600px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
+}
+.img_not h3{
+    text-align: left;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    font-size: 30px;
+}
+.correo{
+    border: 2px var(--rosa) solid;
+    display: inline-block;
+    padding: 10px 30px 15px 10px;
+}
+.correo input{
+    width: 400px;
+}
+.correo button{
+    background-color: var(--diego);
+    padding: 10px 40px;
+    color: var(--blanco);
+    font-weight: bold;
+    cursor: pointer;
+}
+iframe{
+    border-radius: 20px;
+}
+footer{
+    background-color: var(--carnita);
+}
+footer img{
+    display: inline-block;
+    vertical-align: middle;
+    padding-right: 800px;
+}
+footer p{
+    display: inline-block;
+    vertical-align: middle;
+    text-align: end;
+    color: var(--rosa);
+    font-weight: bold;
+}
+.bot{
+    background-color: var(--rosa);
+    height: 10px;
+}
